@@ -1,0 +1,10 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "F:/Vivado/Wordle/Wordle.srcs/sources_1/new/Display.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module Display
+INFO: [VRFC 10-2263] Analyzing Verilog file "F:/Vivado/Wordle/Wordle.srcs/sources_1/new/GuessChecker.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module GuessChecker
+INFO: [VRFC 10-2263] Analyzing Verilog file "F:/Vivado/Wordle/Wordle.srcs/sources_1/new/controller.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module Controller
+INFO: [VRFC 10-2263] Analyzing Verilog file "F:/Vivado/Wordle/Wordle.srcs/sources_1/new/Combi.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module combi
+INFO: [VRFC 10-2263] Analyzing Verilog file "F:/Vivado/Wordle/Wordle.sim/sim_1/behav/xsim/glbl.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module glbl

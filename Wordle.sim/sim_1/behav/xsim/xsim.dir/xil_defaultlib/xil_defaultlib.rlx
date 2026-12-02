@@ -1,0 +1,9 @@
+0.7
+2020.2
+Nov 14 2025
+19:37:27
+F:/Vivado/Wordle/Wordle.sim/sim_1/behav/xsim/glbl.v,1756381829,verilog,,,,glbl,,,,,,,,
+F:/Vivado/Wordle/Wordle.srcs/sources_1/new/Combi.v,1796241109,verilog,,,,combi,,,../../../../../2025.2/Vivado/data/rsb/busdef,,,,,
+F:/Vivado/Wordle/Wordle.srcs/sources_1/new/Display.v,1796241080,verilog,,F:/Vivado/Wordle/Wordle.srcs/sources_1/new/GuessChecker.v,,Display,,,../../../../../2025.2/Vivado/data/rsb/busdef,,,,,
+F:/Vivado/Wordle/Wordle.srcs/sources_1/new/GuessChecker.v,1796241062,verilog,,F:/Vivado/Wordle/Wordle.srcs/sources_1/new/controller.v,,GuessChecker,,,../../../../../2025.2/Vivado/data/rsb/busdef,,,,,
+F:/Vivado/Wordle/Wordle.srcs/sources_1/new/controller.v,1796240998,verilog,,F:/Vivado/Wordle/Wordle.srcs/sources_1/new/Combi.v,,Controller,,,../../../../../2025.2/Vivado/data/rsb/busdef,,,,,

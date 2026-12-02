@@ -1,0 +1,12 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  --include "../../../../../2025.2/Vivado/data/rsb/busdef" \
+"../../../../Wordle.srcs/sources_1/new/Display.v" \
+"../../../../Wordle.srcs/sources_1/new/GuessChecker.v" \
+"../../../../Wordle.srcs/sources_1/new/controller.v" \
+"../../../../Wordle.srcs/sources_1/new/Combi.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort
